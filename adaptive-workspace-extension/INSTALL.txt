@@ -1,0 +1,18 @@
+ADAPTIVE WORKSPACE 0.3
+
+New install:
+1. Unzip into a permanent folder.
+2. Open chrome://extensions and enable Developer mode.
+3. Load unpacked > select the folder with manifest.json.
+4. Pin Adaptive Workspace, open its side panel, and Start tracking.
+
+Updating your existing extension without losing data:
+1. Do NOT remove the old extension.
+2. Copy these new files into its existing source folder, replacing the old files.
+3. Click Reload on its card at chrome://extensions.
+4. Close/reopen the side panel. It should display 0.3.
+
+Colors: open Make it yours, choose a preset or custom Accent/Background, then Save custom colors.
+Workspaces: use + New, then All tasks and each tab's Task menu to move existing tabs.
+
+Read README.md for feedback semantics, tests, privacy, and limitations.

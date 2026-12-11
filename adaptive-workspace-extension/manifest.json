@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Adaptive Workspace",
+  "version": "0.3.0",
+  "description": "Task-aware tab management with local preference learning, reversible archives, and custom colors.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "tabs",
+    "storage",
+    "sidePanel"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Open Adaptive Workspace"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "incognito": "not_allowed"
+}
