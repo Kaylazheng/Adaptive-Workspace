@@ -1,5 +1,7 @@
 # Adaptive Workspace
 
+![Adaptive Workspace demo](adaptive-workspace-demo.gif)
+
 A learning-based Chrome extension that helps you organize browser tabs into task workspaces and decide what to keep or archive.
 
 Adaptive Workspace combines memory-decay rules with online logistic regression to personalize archive recommendations from your feedback. You stay in control: recommendations require approval before closing tabs.
