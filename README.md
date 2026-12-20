@@ -1,6 +1,6 @@
 # Adaptive Workspace
 
-![Adaptive Workspace demo](adaptive-workspace-demo.png)
+![Adaptive Workspace demo](adaptive-workspace-screens.png)
 
 A learning-based Chrome extension that helps you organize browser tabs into task workspaces and decide what to keep or archive.
 
